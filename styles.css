@@ -14,6 +14,62 @@
     --shadow: 0 10px 25px rgba(15, 118, 110, 0.10);
 }
 
+.gallery-section {
+  padding: 4rem 0;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.gallery-item {
+  margin: 0;
+}
+
+.gallery-frame {
+  padding: 12px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+}
+
+.gallery-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.gallery-item figcaption {
+  margin-top: 1rem;
+  color: inherit;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-section {
+    padding: 3rem 0;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -134,7 +190,7 @@ nav {
 }
 
 .research-hero {
-    background-image: url("research_bg.png");
+    background-image: url("wearing lab coat 2.JPG");
 }
 
 .publications-hero {
